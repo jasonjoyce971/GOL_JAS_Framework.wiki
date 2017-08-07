@@ -21,3 +21,9 @@ As you can see then the map name is usually common sense but there can be obscur
 That's all there is to the initial file structure setup. The mission will now be available in the editor so we can start work.
 
 ### Welcome to the Editor
+Open the game and open the mission editor. The interface is pretty straight forward and has 4 main features:
+* The Menu and Tool Bar at the top edge of the screen
+* The Mission Assets bar on the left edge of the screen
+* The Game Assets bar on the right edge of the screen
+* The Game World main image that dominates the rest of the screen
+
