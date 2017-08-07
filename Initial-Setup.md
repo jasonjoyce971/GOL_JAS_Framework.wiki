@@ -18,4 +18,6 @@ With the directory located then, we need the base folder for the mission. For th
 
 As you can see then the map name is usually common sense but there can be obscure references. There is a simple trick to discovering the name of any map. Open the editor on the chosen map and simply save an empty mission. Your missions directory will now contain a mission folder with the correct suffix.
 
-That's all there is to the initial setup. The mission will now be available in the editor so we can start work.
+That's all there is to the initial file structure setup. The mission will now be available in the editor so we can start work.
+
+### Welcome to the Editor
