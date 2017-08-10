@@ -1,1 +1,1 @@
-[Next Page: Built In Factions](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions)
+ 
