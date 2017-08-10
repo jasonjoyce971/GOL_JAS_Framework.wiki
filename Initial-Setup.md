@@ -10,11 +10,15 @@ With the directory located then, we need the base folder for the mission. For th
 * _JAS_Framework - This is the name of the mission. It can be anything you like but common sense dictates that you should use the same name here as you will ultimately use in your OPORD and throughout the mission simply to avoid confusion.
 * .VR - The text after the dot dictates the map that the mission takes place on. The currently available maps in the GOL mod pack are:
     * Altis - Altis
-    * Stratis - Stratis
-    * VR - Virtual Reality
-    * Takistan - Takistan
-    * Zargabad - Zargabad
+    * Chernarus - Chernarus
     * Malden - Malden
+    * ProvingGrounds_PMC - Proving Grounds
+    * Sara - Sahrani
+    * Stratis - Stratis
+    * Takistan - Takistan
+    * Tanoa - Tanoa
+    * VR - Virtual Reality
+    * Zargabad - Zargabad
 
 As you can see then the map name is usually common sense but there can be obscure references. There is a simple trick to discovering the name of any map. Open the editor on the chosen map and simply save an empty mission. Your missions directory will now contain a mission folder with the correct suffix.
 
