@@ -33,42 +33,32 @@ The framework contains 28 pre-configured factions that we can play as with littl
 
 Each faction has unique equipment based as much as possible on real life (obviously the fictional factions like CSAT have their respective Vanilla equipment). Lets take a closer look so you know what you're choosing.
 
-####CSAT
+#### CSAT
 
-####Takistani Army
+#### Russia
 
-####NATO
+#### Takistani Army
 
-####USMC
+#### NATO
 
-####AAF
+#### BAF
 
-####CSAT Vyper Special Forces
+#### USMC
 
-####Spetznaz
+#### AAF
 
-####NATO CTRG Special Forces
+#### Army of the Czech Republic
 
-####22nd Special Air Service Regiment
+#### Chernarus Defence Force
 
-####Marine Special Operations Command
+#### Tanoa Gendarmarie Special Weapons and Tactics Group
 
-####Army of the Czech Republic
+#### US Army
 
-####601st Special Operations Group
+#### Sahrani Liberation Army
 
-####Chernarus Defence Force
+#### Royal Army Corps of Sahrani
 
-####Tanoa Gendarmarie Special Weapons and Tactics Group
+#### Syndikat Paramilitary Drug Cartel
 
-####US Army
-
-####75th Ranger Regiment
-
-####Sahrani Liberation Army
-
-####Royal Army Corps of Sahrani
-
-####Syndikat Paramilitary Drug Cartel
-
-####United Nations Peacekeeping Forces
+#### United Nations Peacekeeping Forces
