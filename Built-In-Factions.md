@@ -1,6 +1,6 @@
 ### Built In Factions
 
-The framework contains 25 pre-configured factions that we can play as with little effort on the part of the editor. These factions are:
+The framework contains 28 pre-configured factions that we can play as with little effort on the part of the editor. These factions are:
 
 * CSAT Hex Camo
 * CSAT Urban Camo
