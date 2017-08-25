@@ -24,10 +24,10 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * Chernarus Defence Force - Forest
 * Chernarus Defence Force - Mountain
 * Tanoa Gendarmerie Special Weapons And Tactics
-* US Army
+* US Army OCP
+* US Army UCP
 * 75th Ranger Regiment
 * Sahrani Liberation Army
-* Royal Army Corps of Sahrani
 * Syndikat Paramilitary Drug Cartel
 * United Nations
 
