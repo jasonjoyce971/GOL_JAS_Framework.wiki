@@ -35,6 +35,10 @@ Each faction has unique equipment based as much as possible on real life (obviou
 
 #### CSAT
 
+The CSAT faction is directly based on the Vanilla CSAT faction. Armed with the Katiba and wearing their trademark Hex pattern camo, they are a near future faction with some specialist equipment such as specialist helmets.
+
+Vyper Group are the CSAT special forces team. Equipped with silencers and other specialist equipment they are comparable to other Army spec ops forces such as Delta Force or the SAS.
+
 #### Russia
 
 #### Takistani Army
