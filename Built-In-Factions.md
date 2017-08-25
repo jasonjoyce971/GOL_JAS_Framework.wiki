@@ -2,10 +2,10 @@
 
 The framework contains 28 pre-configured factions that we can play as with little effort on the part of the editor. These factions are:
 
-* CSAT Hex
-* CSAT Urban
-* CSAT Woodland
-* CSAT Vyper Group
+* [CSAT Hex](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#csat)
+* [CSAT Urban](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#csat)
+* [CSAT Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#csat)
+* [CSAT Vyper Group](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#csat)
 * Russia
 * Spetznaz
 * Takistani Army
