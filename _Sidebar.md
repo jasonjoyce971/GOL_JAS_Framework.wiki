@@ -2,5 +2,5 @@
 
 [**Home**](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki)  
 [**Initial Setup**](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Initial-Setup)  
-[**Built In Factions**](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions)
+[**Built In Factions**](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions)  
 [**Creating a Custom Faction**](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Creating-a-Custom-Faction)
