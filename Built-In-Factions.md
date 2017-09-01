@@ -7,7 +7,7 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [CSAT Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#csat)
 * [CSAT Vyper Group](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#csat)
 * [Russia](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#russia)
-* Spetznaz
+* [Spetznaz](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#russia)
 * Takistani Army
 * NATO MTP
 * NATO Tropical
