@@ -35,13 +35,13 @@ Each faction has unique equipment based as much as possible on real life (obviou
 
 #### CSAT
 
-The CSAT faction is directly based on the Vanilla CSAT faction. Armed with the Katiba and wearing their trademark Hex pattern camo, they are a near future faction with some specialist equipment such as specialist helmets.
+The CSAT faction is directly based on the Vanilla CSAT faction. Armed with the Katiba and wearing their trademark Hex pattern camo, they are a near future faction with some specialist equipment such as specialist helmets. The faction name describes the camo used for the uniform. CSAT Urban for example, uses grey hex camo.
 
 Vyper Group are the CSAT special forces team. Equipped with silencers and other specialist equipment they are comparable to other Army spec ops forces such as Delta Force or the SAS.
 
 #### Russia
 
-The Russia faction is based on modern day Russian Federation forces, specifically the VDV Airborne Regiments. Equipment is based around the AK-74M, the latest incarnation of the AK-47.
+The Russia faction is based on modern day Russian Federation forces, specifically the VDV Airborne Regiments. Equipment is based around the AK-74M, the latest incarnation of the AK-47. RPKs, PKMs and RPGs round out the equipment and the uniform is standard VDV regiment flora camo.
 
 Spetsnaz are the Russian special forces unit. Equipped much the same as the basic infantry but with some specialist toys, the Spetsnaz faction are more closely related to airborne pathfinders than some other SF units. Spetsnaz units attached to airborne brigades are often deployed in this role while other units are trained specifically for CT or intelligence roles depending on the government agency they are attached to. This is because Spetsnaz as an organisation is huge compared to it's western counterparts and has teams in most government agencies ranging from state police to the Navy.
 
