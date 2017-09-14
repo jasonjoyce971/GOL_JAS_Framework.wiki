@@ -59,5 +59,5 @@ If you are editing a container the selected items will be put inside the contain
 * Explosives. This lists all available explosives and mines
 * Misc. Items. This lists everything else from medical supplies to tool kits
 
-The image above shows a decent loadout for a CTRG Squad Leader. As you can see we have the HK416 with UGL fitted with laser pointer, CCO sight and silencer. The uniform is CTRG pattern DPM. The vest is CTRG "Heavy". We have a backpack radio and round the look out with the CTRG Stealth Combat Helmet with goggles. This is great but how do we get this informatino out of the game? Simple enough, click the the Export Button at the bottom of the screen.
+The image above shows a decent loadout for a CTRG Squad Leader. As you can see we have the HK416 with UGL fitted with laser pointer, CCO sight and silencer. The uniform is CTRG pattern DPM. The vest is CTRG "Heavy". We have a backpack radio and round the look out with the CTRG Stealth Combat Helmet with goggles. This is great but how do we get this information out of the game? Simple enough, click the the Export Button at the bottom of the screen.
 
