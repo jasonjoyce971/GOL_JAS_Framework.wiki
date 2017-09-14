@@ -9,9 +9,9 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [Russia](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#russia)
 * [Spetznaz](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#russia)
 * [Takistani Army](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#takistani-army)
-* NATO MTP
-* NATO Tropical
-* NATO CTRG
+* [NATO MTP](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
+* [NATO Tropical](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
+* [NATO CTRG](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
 * BAF
 * BAF 22nd Special Air Service Regiment
 * USMC Desert
@@ -50,6 +50,10 @@ Spetsnaz are the Russian special forces unit. Equipped much the same as the basi
 The Takistani Army is a fictional unit originally created for ARMA 2 Operation Arrowhead. The army is modelled on the stereotypical 3rd world country militia and the equipment is predominantly older generation soviet cast offs. The camo reflects the desert type terrain of Takistan while firearms are from the original AK-74 line.
 
 #### NATO
+
+The NATO faction, like its counterpart CSAT, is actually a Vanilla Faction. This time we see the appearance of the MX family of weapons and an MTP type camo uniform. As with CSAT the name of the faction dictates the appearance. NATO MTP is the original Vanilla MTP while NATO Tropical is the MTP uniforms that arrived with the Apex DLC.
+
+NATO CTRG is the special ops team of the NATO faction. The unit make up is multinational, much like Rainbow in the Tom Clancy Novel Rainbow Six. Unlike Rainbow, CTRG is a deep penetration spec ops force rather than counter terrorism. The CTRG faction is based on the original CTRG team and features UK insignia with CTRG puzzle camo uniforms. Weapons are the HK416 family from Apex with a full suite of spec ops gadgets.
 
 #### BAF
 
