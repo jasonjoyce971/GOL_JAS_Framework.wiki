@@ -20,7 +20,7 @@ This is all well and good but where do we get the data from? The answer is the V
 
 The Virtual Arsenal allows us to pick and choose our loadouts and export the data to an external source. The UI is very easy to understand and use:
 
-INSERT IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/custom_factions_1.jpg)
 
 The UI is dominated by a ragdoll showing the current equipment selection. This camera can be panned, zoomed or moved to give you a different view point if needed.
 
