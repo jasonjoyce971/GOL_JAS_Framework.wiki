@@ -47,6 +47,8 @@ Spetsnaz are the Russian special forces unit. Equipped much the same as the basi
 
 #### Takistani Army
 
+The Takistani Army is a fictional unit originally created for ARMA 2 Operation Arrowhead. The army is modelled on the stereotypical 3rd world country militia and the equipment is predominantly older generation soviet cast offs. The camo reflects the desert type terrain of Takistan.
+
 #### NATO
 
 #### BAF
