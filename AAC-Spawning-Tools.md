@@ -1,13 +1,11 @@
 The framework includes a collection of spawning tools for AAC assets. This is designed to assist the editor in selecting relevant assets for the AAC.
 
-Each AAC callsign has an "initialiser" object.
+Each AAC callsign has an "initialiser" object and a "spawner" object.
 
-//INSERT IMAGE
+//INSERT IMAGE OF DEFAULT ASSETS
 
-This calls the relevant script at mission launch. If you don't want to use a certain callsign, simply delete the initialiser and the script won't run. The initialisation code for each initialiser is pre-configured so if you intend to use OPFOR, simply delete all the BLUFOR and INDEP versions, much like deleting the additional player units.
+The initialiser objects call the relevant script at mission launch to spawn a given asset. If you don't want an asset, simply delete the relevant initialiser. You should also delete the initialisers for the unused sides. So, for example, if we're playing as a BLUFOR faction, delete the OPFOR and INDEP initialisers.
 
-Each callsign also has a "spawner" object.
+The spawner objects mark where the asset will be spawned. These can be copied and pasted as many times as you need then repositioned to place the asset exactly where you want it. You can also rotate the spawner which will change the direction the asset is facing when it spawns.
 
-//INSERT IMAGE
-
-This is where the asset will spawn. These objects can be copied and pasted as much as needed. The objects can then be positioned where you want the asset to spawn, and rotated to make the asset face the correct direction.
+// INSERT IMAGE OF EDITED ASSETS
