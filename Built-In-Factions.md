@@ -14,9 +14,9 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [NATO CTRG](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
 * [BAF](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#baf)
 * [BAF 22nd Special Air Service Regiment](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#baf)
-* USMC Desert
-* USMC Woodland
-* US Marine Special Operations Command
+* [USMC Desert](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
+* [USMC Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
+* [US Marine Special Operations Command](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
 * AAF
 * Army of the Czech Republic
 * ACR 601st Special Forces Group
@@ -57,11 +57,15 @@ NATO CTRG is the special ops team of the NATO faction. The unit make up is multi
 
 #### BAF
 
-The British Armed Forces (BAF) faction is based on modern British Army units, specifically those operating in Afghanistan. The main assault rifle is the L85A2 with full operational upgrade kit such as picatinny handguards and bipod down grips. Machine guns are from Fabrique Nationale and include the 5.56mm MINIMI and the 7.62mm General Purpose Machine Gun (GPMG). AT capability is provided by NLAW and Javelin. BAF units are some of the most professional soldiers in the world and the equipment is designed to display this. Technological superiority is the name of the game here. Uniforms are standard British MTP with the British Army signature Osprey body armour. The most unique point on BAF is that the infantry are issued Bergens as standard allowing units to carry more than other units.
+The British Armed Forces (BAF) faction is based on modern British Army units, specifically those operating in Afghanistan. The main assault rifle is the L85A2 with full operational upgrade kit such as picatinny handguards and bipod down grips. Machine guns are from Fabrique Nationale and include the 5.56mm MINIMI and the 7.62mm General Purpose Machine Gun (GPMG). AT capability is provided by NLAW and Javelin. BAF units are some of the most professional soldiers in the world and the equipment is designed to display this. Technological superiority is the name of the game here. Uniforms are standard British MTP with the British Army signature Osprey body armour. The most unique point on BAF is that the infantry are issued Bergens as standard allowing players to carry more than in other factions.
 
 The 22nd Special Air Service (SAS) is the worlds premier special forces unit and was historically the first unit of its kind. Most other SF units were based on the SAS when they were created. The SAS tend to take liberties with their equipment, often abandoning that which they feel is useless. The L85 is replaced with M-4s, the MINIMI is a stripped down "SF Special Issue" version and extra weight such as helmets has been ditched to make the unit more mobile. This does make the unit more vulnerable meaning intelligent fighting is more important than balls out combat.
 
 #### USMC
+
+The US Marine Corps faction is based on the traditional Marine Assault Infantry role. FROG waterproof uniforms in either woodland or desert pattern are the norm with SPC medium body armour. The USMC still maintain M-16s and never switched to the M-4 which they find frail and not up to the challenges of Marine life. M240 family machine guns provide squad level fire support along with M-136 LAW and SMAW rocket systems.
+
+Marine Special Operations Command (MARSOC) is the USMC contribution to US JSOC. The unit is based around the old Marine Raider formations and operates a lot like Royal Marine Commando teams. The M-16 is ditched in favour of the 7.62mm SCAR to give the team heavier firepower but the support weapons are the same to maintain mobility.
 
 #### AAF
 
