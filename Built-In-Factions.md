@@ -12,8 +12,8 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [NATO MTP](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
 * [NATO Tropical](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
 * [NATO CTRG](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#nato)
-* BAF
-* BAF 22nd Special Air Service Regiment
+* [BAF](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#baf)
+* [BAF 22nd Special Air Service Regiment](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#baf)
 * USMC Desert
 * USMC Woodland
 * US Marine Special Operations Command
@@ -56,6 +56,10 @@ The NATO faction, like its counterpart CSAT, is actually a Vanilla Faction. This
 NATO CTRG is the special ops team of the NATO faction. The unit make up is multinational, much like Rainbow in the Tom Clancy Novel Rainbow Six. Unlike Rainbow, CTRG is a deep penetration spec ops force rather than counter terrorism. The CTRG faction is based on the original CTRG team and features UK insignia with CTRG puzzle camo uniforms. Weapons are the HK416 family from Apex with a full suite of spec ops gadgets.
 
 #### BAF
+
+The British Armed Forces (BAF) faction is based on modern British Army units, specifically those operating in Afghanistan. The main assault rifle is the L85A2 with full operational upgrade kit such as picatinny handguards and bipod down grips. Machine guns are from Fabrique Nationale and include the 5.56mm MINIMI and the 7.62mm General Purpose Machine Gun (GPMG). AT capability is provided by NLAW and Javelin. BAF units are some of the most professional soldiers in the world and the equipment is designed to display this. Technological superiority is the name of the game here. Uniforms are standard British MTP with the British Army signature Osprey body armour. The most unique point on BAF is that the infantry are issued Bergens as standard allowing units to carry more than other units.
+
+The 22nd Special Air Service (SAS) is the worlds premier special forces unit and was historically the first unit of its kind. Most other SF units were based on the SAS when they were created. The SAS tend to take liberties with their equipment, often abandoning that which they feel is useless. The L85 is replaced with M-4s and the C-8 Diemaco. The MINIMI is a stripped down "SF Special Issue" version and extra weight such as helmets has been ditched to make the unit more mobile.
 
 #### USMC
 
