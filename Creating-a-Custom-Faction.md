@@ -59,5 +59,70 @@ If you are editing a container the selected items will be put inside the contain
 * Explosives. This lists all available explosives and mines
 * Misc. Items. This lists everything else from medical supplies to tool kits
 
-The image above shows a decent loadout for a CTRG Squad Leader. As you can see we have the HK416 with UGL fitted with laser pointer, CCO sight and silencer. The uniform is CTRG pattern DPM. The vest is CTRG "Heavy". We have a backpack radio and round the look out with the CTRG Stealth Combat Helmet with goggles. This is great but how do we get this information out of the game? Simple enough, click the the Export Button at the bottom of the screen.
+The image above shows a decent loadout for a CTRG Squad Leader. As you can see we have the HK416 with UGL fitted with laser pointer, CCO sight and silencer. The uniform is CTRG pattern DPM. The vest is CTRG "Heavy". We have a backpack radio and round the look out with the CTRG Stealth Combat Helmet with goggles. This is great but how do we get this information out of the game? Simple enough, click the the Export Button at the bottom of the screen. This data can then be pasted into your favourite text editor. The relevant parts are then ready to be put into the load out script.
 
+#### Walkthrough
+
+Lets go through the process step by step by making a load out. We'll make a modern British Rifleman kind of what you would expect to see in Afghanistan.
+
+First step then, load up the game and enter the virtual arsenal. Ignore the ragdoll for now, it will have a randomly selected loadout.
+
+We'll simply start at the top of the equipment toolbar and work our way down. This means we'll look for our rifle first. Since we're making a British Rifleman we want the L85A2 or SA-80. To make it look more modern we'll use the version with the operational enhancement pack which includes a down grip and picatinny rail:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout1.jpg)
+
+To add to the authenticity we will also add some attachments. First up, the ACOG sight (this is just an example, normally clan riflemen are not allowed scopes). Remember, attachments are found on the right menu and are context sensitive to the left menu selection. You will only see those attachments that can fit on the rifle:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout2.jpg)
+
+As a final piece of realism, we'll add the Surefire Vortex Flash Eliminator which was another operational upgrade:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout3.jpg)
+
+That finishes the rifle. The next option on the left menu is a launcher which we will skip since we don't wnt one for a basic rifleman. This brings us to the pistol which we do want. We'll take the Glock 17 which was the operational side arm for British soldiers in Afghanistan:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout4.jpg)
+
+We'll add the pistol flashlight since this is a standard attachment for most British units:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout5.jpg)
+
+Next up comes the uniform. Our theme is modern British so we want MTP camo which has been standard issue British uniform since around 2009:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout6.jpg)
+
+Body armour or PLCE comes next. British soldiers wear Osprey body armour which has integrated PLCE so we'll go for that. There are a couple of variants so we'll choose the Rifleman version since we're making a basic Rifleman:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout7.jpg)
+
+Now we come to our backpack. We'll use something smaller than the basic British issue bergen. This guy could be on a patrol or could be part of a mechanised unit so his bergen is in his vehicle while he carries a small amount of supplies in a patrol sack. The kitbag is a pretty good all round backpack and we can have it in MTP to suite our uniform so we'll choose that. We also fill the backpack with the ammunition we need for our weapons. We'll need these references later on:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout8.jpg)
+
+Finally we round the look off with a British Mk7 Helmet. Again there are a couple of versions, we'll take the Netting version since this was predominant at the time. With the selection finished, we click export:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout9.jpg)
+
+We now need to paste this data somewhere. I prefer to use notepad but everyone will have their own preference. Simply open the the text editor and paste the data in:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/exportImage.png)
+
+There is a lot of data here but we don't need it all. Minimise the text editor but don't close it. Navigate to the mission folder then go through to Modules\Gear\Scripts\Classes and open the file called CAMPAIGN-W.sqf:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/exportImage2.png)
+
+If you've not opened an SQF file before and your system needs an application to use, you can use notepad, notepad++ or any other basic text editor. I recommend notepad++ since it can have syntax highlighting for the SQF language.
+
+This script file contains everything we need to create a custom faction but at present it won't work. This is because the data needed is missing:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/exportImage3.png)
+
+We need to fill in the blanks with the data from the virtual arsenal. Lets start at the top of the script. We didn't add any goggles so we can skip those and go to helmet. Now then we need to find the helmet value in the exported data. The exported data types are easy enough to trace, just pause and think about the words for a minute. You can see there are a lot of script commands such as addUniform or addBackpack. The commands then give us a hint at what we're looking at. The one we're interested in is addHeadgear:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/exportImage4.png)
+
+We need the "String" name of the headgear, this is the text inside the quote marks next to the addHeadgear command as shown in the image above. Copy this text and paste it between the quote marks next to the _helmet variable. That is our helmet defined. We now need to repeat the process for all of our equipment:
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/exportImage5.png)
+
+We can then export other roles by repeating the process of going through the Virtual Arsenal, exporting the role then finally copying the data into the relevant places in the script.
