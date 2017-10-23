@@ -79,7 +79,7 @@ As a final piece of realism, we'll add the Surefire Vortex Flash Eliminator whic
 
 ![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout3.jpg)
 
-That finishes the rifle. The next option on the left menu is a launcher which we will skip since we don't wnt one for a basic rifleman. This brings us to the pistol which we do want. We'll take the Glock 17 which was the operational side arm for British soldiers in Afghanistan:
+That finishes the rifle. The next option on the left menu is a launcher which we will skip since we don't want one for a basic rifleman. This brings us to the pistol which we do want. We'll take the Glock 17 which was the operational side arm for British soldiers in Afghanistan:
 
 ![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/loadout4.jpg)
 
