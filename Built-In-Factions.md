@@ -71,7 +71,7 @@ Marine Special Operations Command (MARSOC) is the USMC contribution to US JSOC. 
 
 The Altis Armed Forces (AAF) faction is directly based on the Vanilla AAF faction. Uniforms are AAF standard digital camo while weapons are the F-2000 family. LMGs are the Stoner and Zafir while AT is covered by older generation LAW and NLAW.
 
-The AAF is intentionally sub-standard, especially when compared to the other Vanilla factions. This is to suite the theme of the Vanilla faction and makes the faction feel more like a provincial militia from a second world country.
+The AAF is intentionally sub-standard, especially when compared to the other Vanilla factions. They lack hi-tech equipment and do not have a special forces contingent. This is to suite the theme of the Vanilla faction and makes the faction feel more like a provincial militia from a second world country.
 
 #### Army of the Czech Republic
 
