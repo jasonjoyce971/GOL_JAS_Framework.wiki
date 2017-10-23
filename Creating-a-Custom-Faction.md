@@ -16,7 +16,7 @@ If you are looking at creating a custom faction you will probably have some idea
 
 This is all well and good but where do we get the data from? The answer is the Virtual Arsenal.
 
-**The Virtual Arsenal**
+#### The Virtual Arsenal
 
 The Virtual Arsenal allows us to pick and choose our loadouts and export the data to an external source. The UI is very easy to understand and use:
 
