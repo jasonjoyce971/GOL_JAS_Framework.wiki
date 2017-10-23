@@ -17,7 +17,7 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [USMC Desert](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
 * [USMC Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
 * [US Marine Special Operations Command](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
-* AAF
+* [AAF](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#aaf)
 * Army of the Czech Republic
 * ACR 601st Special Forces Group
 * Chernarus Defence Force - Desert
@@ -68,6 +68,10 @@ The US Marine Corps faction is based on the traditional Marine Assault Infantry 
 Marine Special Operations Command (MARSOC) is the USMC contribution to US JSOC. The unit is based around the old Marine Raider formations and operates a lot like Royal Marine Commando teams. The M-16 is ditched in favour of the 7.62mm SCAR to give the team heavier firepower but the support weapons are the same to maintain mobility.
 
 #### AAF
+
+The Altis Armed Forces (AAF) faction is directly based on the Vanilla AAF faction. Uniforms are AAF standard digital camo while weapons are the F-2000 family. LMGs are the Stoner and Zafir while AT is covered by older generation LAW and NLAW.
+
+The AAF is intentionally sub-standard, especially when compared to the other Vanilla factions. This is to suite the theme of the Vanilla faction and makes the faction feel more like a provincial militia from a second world country.
 
 #### Army of the Czech Republic
 
