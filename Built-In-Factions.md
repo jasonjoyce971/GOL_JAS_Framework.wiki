@@ -18,8 +18,8 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [USMC Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
 * [US Marine Special Operations Command](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#usmc)
 * [AAF](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#aaf)
-* Army of the Czech Republic
-* ACR 601st Special Forces Group
+* [Army of the Czech Republic](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#army-of-the-czech-republic)
+* [ACR 601st Special Forces Group](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#army-of-the-czech-republic)
 * Chernarus Defence Force - Desert
 * Chernarus Defence Force - Forest
 * Chernarus Defence Force - Mountain
@@ -74,6 +74,10 @@ The Altis Armed Forces (AAF) faction is directly based on the Vanilla AAF factio
 The AAF is intentionally sub-standard, especially when compared to the other Vanilla factions. They lack hi-tech equipment and do not have a special forces contingent. This is to suite the theme of the Vanilla faction and makes the faction feel more like a provincial militia from a second world country.
 
 #### Army of the Czech Republic
+
+The Army of the Czech Republic faction is based on the modern Czech Armed Forces. This faction forms a kind of blend between East and West as they make use of the best equipment from both sides of the old Cold War. Czech pattern woodland camo uniforms are featured along with the Czech Bren family of rifles. Heavy weapons include the Swedish MAAWS, Czech copy RPGs, PKM machine guns and MINIMI light machine guns. Sidearms are also from the up and coming Czech home made arsenal including the EVO SMG and Phantom pistol.
+
+The 601st Special Forces Group are the Czech Special Forces Formation. They operate a lot like US Army Rangers and are more of an airborne/mechanised special ops capable unit rather than dedicated special ops. The specialist nature of their deployments gives them access to a wider range of weaponry including US M-4s and M-60s, LRR marksman rifles and Javelin AT weapons.
 
 #### Chernarus Defence Force
 
