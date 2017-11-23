@@ -20,9 +20,9 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [AAF](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#aaf)
 * [Army of the Czech Republic](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#army-of-the-czech-republic)
 * [ACR 601st Special Forces Group](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#army-of-the-czech-republic)
-* Chernarus Defence Force - Desert
-* Chernarus Defence Force - Forest
-* Chernarus Defence Force - Mountain
+* [Chernarus Defence Force - Desert](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
+* [Chernarus Defence Force - Forest](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
+* [Chernarus Defence Force - Mountain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
 * Tanoa Gendarmerie Special Weapons And Tactics
 * US Army OCP
 * US Army UCP
@@ -80,6 +80,10 @@ The Army of the Czech Republic faction is based on the modern Czech Armed Forces
 The 601st Special Forces Group are the Czech Special Forces Formation. They operate a lot like US Army Rangers and are more of an airborne/mechanised special ops capable unit rather than dedicated special ops. The specialist nature of their deployments gives them access to a wider range of weaponry including US M-4s and M-60s, LRR marksman rifles and Javelin AT weapons.
 
 #### Chernarus Defence Force
+
+The Chernarus Defence Force is a fictional faction owing its creation to ARMA 2. The faction itself is modelled as an Eastern Bloc country similar to Slovakia or Ukraine immediately after the cold war. Weapons are older generation Russian made AK-74s, RPKs and PKPs with RPG and Metis AT weapons. Uniforms are dictated by the sub-faction choice with desert being pale sand coloured, forest being dark green and mountain a paler green.
+
+As a civil defence force similar to the AAF, the CDF does not have a special forces unit.
 
 #### Tanoa Gendarmarie Special Weapons and Tactics Group
 
