@@ -32,7 +32,7 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [Royal Army Corps of Sahrani - Urban](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#royal-army-corps-of-sahrani)
 * [Royal Army Corps of Sahrani - Arid](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#royal-army-corps-of-sahrani)
 * [Royal Army Corps of Sahrani - Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#royal-army-corps-of-sahrani)
-* Syndikat Paramilitary Drug Cartel
+* [Syndikat Paramilitary Drug Cartel](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#syndikat-paramilitary-drug-cartel)
 * United Nations
 
 Each faction has unique equipment based as much as possible on real life (obviously the fictional factions like CSAT have their respective Vanilla equipment). Lets take a closer look so you know what you're choosing.
@@ -113,8 +113,12 @@ The unit is very similar to the Takistani Army but with subtle differences in eq
 
 The Royal Army Corps of Sahrani is a fictional unit originally created for ARMA as the counterpart to the Sahrani Liberation Army. While the SLA is heavily influenced by the east, RACS are heavily equipped by the US and as such look a lot like the US Army of the early to mid 90s. M-16s, M-249s and M-240s provide squad level firepower while AT capability is in the form of M72 LAW and M3 MAAWS.
 
-The sub-factions are purely a way of choosing uniform, weapons remain the same throughout.
+The sub-factions are purely a way of choosing uniform, weapons remain the same throughout. RACS has no special forces contingent.
 
 #### Syndikat Paramilitary Drug Cartel
+
+The Syndikat Paramilitary Drug Cartel is a fictional faction that appears in the Apex DLC for ARMA 3. They are based on the paramilitary drug cartels of South and Central America and as such make use of a wide variety of weapons that would normally be expected to appear on the global black market. AK variant rifles along with M-249s make up the most common squad level weapons while specialists carry the HK121 machine gun or M-14 assault/marksman rifle.
+
+Uniform is largely whatever they can get their hands on with a tendency toward camo pattern camping gear. As you may expect, Syndikat has no special forces group.
 
 #### United Nations Peacekeeping Forces
