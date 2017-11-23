@@ -23,7 +23,7 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [Chernarus Defence Force - Desert](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
 * [Chernarus Defence Force - Forest](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
 * [Chernarus Defence Force - Mountain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
-* Tanoa Gendarmerie Special Weapons And Tactics
+* [Tanoa Gendarmerie Special Weapons And Tactics](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#tanoa-gendarmarie-special-weapons-and-tactics-group)
 * US Army OCP
 * US Army UCP
 * 75th Ranger Regiment
@@ -86,6 +86,10 @@ The Chernarus Defence Force is a fictional faction owing its creation to ARMA 2.
 As a civil defence force similar to the AAF, the CDF does not have a special forces unit.
 
 #### Tanoa Gendarmarie Special Weapons and Tactics Group
+
+The Tanoa Gendarmarie SWAT Group is a police force specially trained and equipped to deal with armed gangs or hostage situations. Weapons include G-36C suppressed assault rifles, M1014 shotguns, MP5K sub-machine guns and M40A5 sniper rifles. Anti-vehicle capability is provided by M72 LAW and the M107 anti-materiel rifle. Uniforms are obviously police uniforms.
+
+As a police response unit, the SWAT group are technically special forces in their own right. Furthermore they have their own dedicated ammo crate to deal with the specialist weapons. These weapons mean that the SWAT group requires a bit more thought from players in order to succeed.
 
 #### US Army
 
