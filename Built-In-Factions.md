@@ -27,7 +27,7 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [US Army OCP](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#us-army)
 * [US Army UCP](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#us-army)
 * [75th Ranger Regiment](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#us-army)
-* Sahrani Liberation Army
+* [Sahrani Liberation Army](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#sahrani-liberation-army)
 * Syndikat Paramilitary Drug Cartel
 * United Nations
 
@@ -48,6 +48,8 @@ Spetsnaz are the Russian special forces unit. Equipped much the same as the basi
 #### Takistani Army
 
 The Takistani Army is a fictional unit originally created for ARMA 2 Operation Arrowhead. The army is modelled on the stereotypical 3rd world country militia and the equipment is predominantly older generation soviet cast offs. The camo reflects the desert type terrain of Takistan while firearms are from the original AK-74 line.
+
+The unit is very similar to the Sahrani Liberation Army but with subtle differences in equipment allocation and uniform. The Takistani Army is closer to a professional fighting force while the SLA is closer to a guerrilla militia.
 
 #### NATO
 
@@ -98,6 +100,10 @@ The US Army faction is based on a typical American air mobile unit such as the 1
 The 75th Ranger Regiment is a special operations capable infantry unit of the US Army. While they are not dedicated special forces, they are capable of carrying out conventional special forces tasks when required. They frequently train with SFOD-D (Delta Force) and DEVGRU (SEAL Team 6) but remain part of Army command rather than JSOC. While the OCP camo scheme is retained from its army background, the Rangers replace their M-4s with the HK Mk18 Mod 1 while the majority of the equipment stays the same. They are after all an infantry regiment first and foremost.
 
 #### Sahrani Liberation Army
+
+The Sahrani Army is a fictional unit originally created for ARMA as the counterpart to the Royal Army Corps of Sahrani. The army is modelled on a stereotypical 3rd world country militia and the equipment is predominantly older generation soviet cast offs. The camo reflects the semi-arid type terrain of Sahrani while firearms are from the original AK-74 line.
+
+The unit is very similar to the Takistani Army but with subtle differences in equipment allocation and uniform. The Takistani Army is closer to a professional fighting force while the SLA is closer to a guerrilla militia.
 
 #### Royal Army Corps of Sahrani
 
