@@ -24,9 +24,9 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [Chernarus Defence Force - Forest](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
 * [Chernarus Defence Force - Mountain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#chernarus-defence-force)
 * [Tanoa Gendarmerie Special Weapons And Tactics](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#tanoa-gendarmarie-special-weapons-and-tactics-group)
-* US Army OCP
-* US Army UCP
-* 75th Ranger Regiment
+* [US Army OCP](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#us-army)
+* [US Army UCP](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#us-army)
+* [75th Ranger Regiment](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#us-army)
 * Sahrani Liberation Army
 * Syndikat Paramilitary Drug Cartel
 * United Nations
@@ -92,6 +92,10 @@ The Tanoa Gendarmarie SWAT Group is a police force specially trained and equippe
 As a police response unit, the SWAT group are technically special forces in their own right. Furthermore they have their own dedicated ammo crate to deal with the specialist weapons. These weapons mean that the SWAT group requires a bit more thought from players in order to succeed.
 
 #### US Army
+
+The US Army faction is based on a typical American air mobile unit such as the 101st Airborne or 7th Cavalry. The main weapon is the M-4 with squad level fire support in the form of M249s and M240s. AT capability comes from the M136 and M3 MAAWS. There are 2 uniform variants, Operational Combat Pattern (OCP) and Universal Combat Pattern (UCP) and the 2 sub-factions relate to these uniform choices. UCP is the usual day to day grey camo of the US Army currently in service around the world. OCP is closer to British MTP and is scheduled to replace UCP by the end of 2019.
+
+The 75th Ranger Regiment is a special operations capable infantry unit of the US Army. While they are not dedicated special forces, they are capable of carrying out conventional special forces tasks when required. They frequently train with SFOD-D (Delta Force) and DEVGRU (SEAL Team 6) but remain part of Army command rather than JSOC. While the OCP camo scheme is retained from its army background, the Rangers replace their M-4s with the HK Mk18 Mod 1 while the majority of the equipment stays the same. They are after all an infantry regiment first and foremost.
 
 #### Sahrani Liberation Army
 
