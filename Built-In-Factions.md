@@ -33,7 +33,7 @@ The framework contains 28 pre-configured factions that we can play as with littl
 * [Royal Army Corps of Sahrani - Arid](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#royal-army-corps-of-sahrani)
 * [Royal Army Corps of Sahrani - Woodland](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#royal-army-corps-of-sahrani)
 * [Syndikat Paramilitary Drug Cartel](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#syndikat-paramilitary-drug-cartel)
-* United Nations
+* [United Nations](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Built-In-Factions#united-nations-peacekeeping-forces)
 
 Each faction has unique equipment based as much as possible on real life (obviously the fictional factions like CSAT have their respective Vanilla equipment). Lets take a closer look so you know what you're choosing.
 
@@ -122,3 +122,7 @@ The Syndikat Paramilitary Drug Cartel is a fictional faction that appears in the
 Uniform is largely whatever they can get their hands on with a tendency toward camo pattern camping gear. As you may expect, Syndikat has no special forces group.
 
 #### United Nations Peacekeeping Forces
+
+The United Nations faction is technically speaking a sub-faction of the CDF. The faction first appeared in ARMA 2 and is largely based on the CDF in terms of equipment. The only real difference is the presence of the traditional blue UN markings and white UN vehicles. The faction was added for the sole purpose of making it easier to create humanitarian operations.
+
+The UN are a humanitarian force and as such have no special forces outfit.
