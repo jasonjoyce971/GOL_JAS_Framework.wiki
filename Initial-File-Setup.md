@@ -5,7 +5,9 @@ C:\Users\Username\Documents\Arma 3\Missions or your operating system equivalent.
 If you use a different profile from the default this becomes:  
 C:\Users\Username\Documents\Arma 3 - Other Profiles\Profilename\Missions.
 
-With the directory located then, we need the base folder for the mission. For this we simply copy the framework folder named CO@126_JAS_Framework.VR This is a pretty cryptic name for a folder but it does actually have some meaning. Lets look at the parts of the name:  
+With the directory located then, we need the base folder for the mission. For this we simply copy the framework folder named CO@126_JAS_Framework.VR It is important that you copy the whole folder otherwise the scripts that form the framework will not be available.
+
+The file name is a pretty cryptic name for a folder but it does actually have some meaning. Lets look at the parts of the name:  
 * CO@126 - This dictates the game mode and the number of players separated by the @ sign. Game mode will nearly always be CO for GOL missions but there are others listed at [GOL Mission Requirements](http://www.gol-clan.co.uk/forum/topic/1338-mission-requirements/)
 * _JAS_Framework - This is the name of the mission. It can be anything you like but common sense dictates that you should use the same name here as you will ultimately use in your OPORD and throughout the mission simply to avoid confusion.
 * .VR - The text after the dot dictates the map that the mission takes place on. The currently available maps in the GOL mod pack are:
