@@ -1,12 +1,184 @@
+# Mission Creation Walkthrough
+
+This walkthrough is provided to help you understand the various systems of the framework by using practical examples. We will work from the base empty framework to a fully functioning mission.
+
+The easiest way to go about creating a mission is to work through the process in a series of stages. The way you do that is down to your own preference but for the purposes of this tutorial we will use my own design process. The stages then are as follows:
+
+* Base Mission Concept
+* Choose terrain to suite mission concept
+* Initial File Setup
+* Choose/Create Faction to suite mission concept and terrain
+* Select AAC Assets to suite mission concept and terrain
+* Layout initial "HQ" starting/respawn area
+* Test loadout, AAC Assets and respawn system
+* Construct and test objectives sequentially working through mission timeline
+* Full play test
+* Server upload and final play test
+
+### Base Mission Concept
+
+This is where the whole process starts. Any fool can throw a selection of enemy into a town and call it a mission but this would be a very poor game. The best missions have an overarching story behind them that drives the mission and makes the player feel like their actions and performance has some sort of impact. The term "immersion" is thrown around by a lot of players and this first stage is critical to building the immersion that will make players want to replay your mission over and over.
+
+The problem here is that no-one can tell you what makes a good mission concept. This is something only you can decide upon based on your own experiences in game. When you're playing if you see a particularly nasty hill or a claustrophobic town filled with alleys and find yourself thinking "I'd hate to be attacking that", you've got the basis of a mission. If you're watching a movie and see a special forces air mobile strike on a building and think "that would be cool as fuck", you've got the basis of a mission.
+
+The concept then is the base on which the entire mission is made. It should dictate your faction, your equipment, the terrain and even the flow of the mission in order to maintain immersion.
+
+For the purposes of this tutorial we will have a fixed concept, SF targeting enemy 2nd line infrastructure ahead of the main friendly advance. We now know the mission we're going to build, next up we need a map to play on.
+
+### Terrain
+
+The terrain is a major decision that can make or break your mission. There is no point in using Sahrani for a CQB mission since you can't enter any of the buildings!
+
+To that end then the terrain should be dictated by your mission concept. If you are building a mission that features mass armour formations, you need something open so the tanks can operate. If you're building a spec ops infiltration mission then you need cover and concealment so the team can infiltrate undetected. Think long and hard about your concept and choose a map and area that suite the concept as much as possible.
+
+For the purposes of our mission then we need an area that will allow the players to get eyes on enemy targets while staying hidden so they can fulfil the mission concept objective of targeting infrastructure either with designated artillery, designated airstrikes or the squads own weaponry. We also need a major objective for the friendly operation we are supporting. Stratis is a good choice for this. The valleys and forests give us ingress routes with concealment and we can use Mike 26, Camp Maxwell, Camp Rogain or the Airport as major objectives.
+
+With that decision made then, we need to configure our mission file.
+
+### Initial File Setup
+
+This is covered in its own wiki page [here](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Initial-File-Setup)
+
+Make sure you have downloaded the latest version of the framework and extract the zip file into your missions directory.
+
+You must now rename the mission folder in accordance with the guidelines in the Initial File Setup page. Name your file CO@42_Framework_Tutorial.Stratis
+
+This prepares the folder for use in the editor.
+
+Companion Video:
+
 ### Welcome to the Editor
-Open the game and open the mission editor. The interface is pretty straight forward and has 4 main features:
+
+The editor interface is pretty straight forward and has 4 main features:
 * The Menu and Tool Bar at the top edge of the screen
 * The Mission Assets bar on the left edge of the screen
 * The Game Assets bar on the right edge of the screen
 * The Game World main image that dominates the rest of the screen
 
-We will deal with the various tools in later pages as and when we need them. For now, lets get the framework into the editor. Using either the menu or the tool bar, select open mission. This opens a browser a bit like a normal Windows explorer browser and lets us select any folder in the missions directory mentioned above. As you build more missions you may want to add sub-folders to organise your files better but for now just open the framework mission you added above.
+We will deal with the various tools as and when we need them. For now, lets get the framework into the editor. Using either the menu or the tool bar, select open mission. This opens a browser a bit like a normal Windows explorer browser and lets us select any folder in the missions directory mentioned above. As you build more missions you may want to add sub-folders to organise your files better but for now just open the mission we added above.
 
 The mission folder contains everything you need to start building a mission straight out of the box including default units that are pre-configured. Those units and triggers will be located in the bottom left corner of the map.
 
-The first decision to make then is what faction you intend to play as. Each faction has a given side either west, east or independent. You can create your own faction which we will cover later or choose one of the factions built into the framework.
+The next decision to make then is what faction we intend to play as. Since we are an invading force landing on an island, we will make a maritime faction. Furthermore to keep things relatively simple we will use as many vanilla assets as possible since this will reduce the chances of hitting problems with equipment. Finally since this is a tutorial we will create our own faction. We will base this faction on vanilla NATO since they have access to maritime aircraft and of course, the carrier.
+
+Since we will play as a western faction, we can delete the OPFOR and INDEP assets that will not be required. You can drag a box around these and hit delete of delete them individually. Be careful not to delete anything connected to the BLUFOR faction since these are the assets we will need.
+
+Companion Video:
+
+### Faction Creation
+
+Rather than simply use a built in faction, we will go through the process of making a faction. This will help you in the future when you come to make more missions.
+
+For now then, save the mission, exit the editor and go to the Virtual Arsenal. The process is described in its own wiki page [here](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Creating-a-Custom-Faction) so we won't go into specifics. Instead I'll describe my personal method for creating a faction.
+
+To start then, we know we are looking at the NATO faction. Furthermore we know that Stratis is kind of semi-arid. This means that the best uniform choice will be the standard NATO MTP. This also means that our weapon choices should either be standard black or kind of desert coloured. Obviously the MX family would work but we are playing as Special Forces so we want some specialist gear in there to set us apart from the regular NATO grunts.
+
+Before we start, lets think about the various roles available in our regular clan games:
+
+* Platoon Leader
+* FAC
+* Squad Leader
+* Squad Medic
+* Fire Team Leader
+* AT Rifleman
+* Grenadier
+* Assistant Gunner
+* Automatic Rifleman
+* MAT Rifleman
+* Assistant MAT Rifleman
+* Medium Machine Gunner
+* Assistant Medium Machine Gunner
+* Rotary/VTOL Pilot
+* Jet Pilot
+* Para-rescueman
+* Anvil Crewman
+* Dragon Mortarman
+* Hunter Scout
+
+Wow that's a lot of stuff to work through. Or is it? If you think about the roles, a lot of them share equipment albeit with slight variations. We can streamline the process then by only looking for the equipment rather than building each specific role. To that end then we will create loadouts for:
+
+* Platoon Lead/FAC/Squad Lead/Fire Team Lead/Grenadier - all share UGL weapons
+* AT Rifleman/Para-rescueman/Dragon Mortarman - all share basic rifles
+* Assistant Gunner/Automatic Rifleman - unique backpack with SAW
+* MAT Rifleman/Medium Machine Gunner - heavier launcher and machine gun
+* Rotary/VTOL Pilot/Anvil Crewman - carbine weapons with custom headgear and PLCE
+* Jet Pilot/Hunter Scout - Jet Pilot uniform and headgear but equipped with Hunters Marksman Rifle and ammo
+
+That is way easier, 6 loadouts to create. Into the arsenal we go then.
+
+The simplest way to do this is to start at the top of the lists and work our way down. So then we start with Primary Weapons and the UGL equipped roles. We will select the MX 3GL (Black). This gives us our UGL as required by our role but also makes it feel a little more special than the standard desert version. We will also add some ancillary equipment since as SF we would expect to have access to some hi-tec toys. To that end then we will add the Laser Pointer (red) and the Sound Suppressor (6.5mm). All looks good so we can push on to the next list item.
+
+Next on the list then is secondary weapons or launchers. We don't actually want one so we can skip this and go onto pistols. We will use the FNX-45 Tactical since the heavier pistol is more likely to be used by spec ops units. We will also add some ancils again to help make it look more special. Select the MRD sight, pistol flashlight and sound suppressor (.45 ACP) to finish off the pistol.
+
+Next up then we have our uniform. We can have lots of variations here but we will stick to our NATO concept and go with Combat Fatigues (MTP).
+
+Next comes our vest or PLCE. We will again stick to our NATO concept but we can go one step further here and stick to our role also. To that end we will select the Carrier GL Rig (MTP) which gives us a heavy vest with UGL rounds on it.
+
+Next comes our backpack. Since this role includes all our leaders we will select our ground role radio backpack here. We need a backpack that fits with our camo so we will take the RT-1523 (ASIP) Big RHS. While we work on the backpack, we will add our ammunition to the backpack so we can reference it later on. We need normal ball ammo, tracer ammo and pistol ammo so add 6.5mm 30rnd Mag, 6.5mm 30rnd Tracer Mag and .45 ACP 11rnd Mag to the backpack contents.
+
+Next up we need a helmet. We will use the enhanced combat helmet since we're spec ops. To suite our uniform then select Enhanced Combat Helmet (Desert).
+
+Finally we need some goggles. These are entirely optional and you could simply leave the option blank. There are also other items that come under goggles that can add unique touches to a unit. Lets stick to the whole futuristic vibe that the NATO faction gives us and select Tactical Glasses.
+
+That's all we need so hit export and paste the data into a notepad or whatever text editor you prefer.
+
+Companion Video:
+
+We need to repeat the process for the other roles. We won't go through it all again, simply make up the loadouts with the following items:
+
+AT Rifleman/Para-rescueman/Dragon Mortarman:
+* Replace Rifle with MX (Black)
+* Add NLAW (the vanilla one)
+* Change uniform to Combat Fatigues (MTP)(Tee)
+* Change vest to Carrier Rig (Green)
+* Change backpack to Kitbag (MTP)
+* Change helmet to Enhanced Combat Helmet (Grass)
+
+Remember to export before continuing
+
+Assistant Gunner/Automatic Rifleman:
+* Replace Rifle with MX LSW (Black)
+* Add Bipod (Black)[NATO] to the Rifle
+* Change uniform to Recon Fatigues (MTP)
+* Change vest to Carrier Lite (Green)
+* Change backpack to Carryall Backpak (MTP)
+* Add 6.5mm 100rnd Mag to backpack
+* Add 6.5mm 100rnd Tracer Mag to backpack
+
+Remember to export before continuing
+
+MAT Rifleman/Medium Machine Gunner:
+* Replace Rifle with LWMMG (Black)
+* Add Sound Suppressor (.338,Black) to rifle
+* Change launcher to Titan MPRL Compact (Olive)
+* Change uniform to Worn Combat Fatigues (MTP)
+* Change vest to Carrier Special Rig (Green)
+* Change backpack to Bergen Backpack (MTP) - We won't use this but we need the space
+* Add .338 NM 130rnd Belt to Backpack
+* Add Titan AT Missile to Backpack
+* Add Titan AP Missile to Backpack
+* Change helmet to Enhanced Combat Helmet (Snakeskin)
+
+Remember to export before continuing
+
+Rotary/VTOL Pilot/Anvil Crewman:
+* Replace Rifle with MXC (Black)
+* Change uniform to Heli Pilot Coveralls [NATO]
+* Change vest to Tactical Vest (Olive)
+* Change helmet to Heli Pilot Helmet [NATO]
+
+Remember to export before continuing
+
+Jet Pilot/Hunter Scout:
+* Replace Rifle with Noreen "Bad News" ULR (Black)
+* Add AMS (Black), Sound Suppressor .338 (Black) and Bipod (Black)[NATO] to the Rifle
+* Change Uniform to Pilot Coveralls [NATO]
+* Add .338 10rnd Mag (API526) to uniform
+* Change vest to Rangemaster Belt
+* Add .338 10rnd Mag (300gr Sierra Matchking HPBT) to belt
+* Change backpack to Steerable Parachute
+* Change helmet to Pilot Helmet [NATO]
+
+Remember to export before continuing
+
+We now have all the data we need to create our loadout script.
