@@ -141,7 +141,7 @@ Assistant Gunner/Automatic Rifleman:
 * Add Bipod (Black)[NATO] to the Rifle
 * Change uniform to Recon Fatigues (MTP)
 * Change vest to Carrier Lite (Green)
-* Change backpack to Carryall Backpak (MTP)
+* Change backpack to Carryall Backpack (MTP)
 * Add 6.5mm 100rnd Mag to backpack
 * Add 6.5mm 100rnd Tracer Mag to backpack
 
