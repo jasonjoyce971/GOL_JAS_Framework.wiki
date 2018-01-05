@@ -187,4 +187,57 @@ Jet Pilot/Hunter Scout:
 
 Remember to export before continuing
 
-We now have all the data we need to create our loadout script.
+We now have all the data we need to create our loadout script. Navigate your way to the mission folder then access the gear scripts. We will edit the NATO Desert script to keep things simple. The address will be something like C:\Users\Jason\Documents\Arma 3\missions\CO@42_Framework_Tutorial.Stratis\Modules\Gear\Scripts\Classes\NATO-D.sqf
+
+SQF files are ARMA script files. They can be opened with any text editor such as notepad but I recommend using [notepad++](https://notepad-plus-plus.org/download/v7.5.4.html). This can have language support for SQF scripts to help you with more in depth scripting later in your editing career. For now we can just use it as a basic text editor.
+
+No matter your preference, you will have to associate SQF files with whatever program you intend to use. With that done, open the NATO-D.sqf file.
+
+Don't worry if none of the script makes sense, it soon will. Like everything it is easier to tackle the script in stages and you will notice that there are "blocks" of code. We will tackle each in turn to help you understand what is going on. The first block then should look like this:
+
+_goggles = "G_Combat";  
+_helmet = ["H_HelmetB_light_desert","H_HelmetSpecB_paint2"] call BIS_fnc_selectRandom;  
+_uniform = ["U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_tshirt"] call BIS_fnc_selectRandom;  
+_vest = "V_PlateCarrierSpec_mtp";  
+_backpack = "B_Kitbag_mcamo";  
+_backpackRadio = _backpack;  
+if (GVARMAIN(mod_TFAR)) then {  
+	_backpackRadio = "tf_rt1523g_big_bwmod";  
+};  
+
+What we have here is a collection of variables. Think of variables as containers that hold information. _goggles is the container that holds our goggles for example. The variables are named in such a way that you should be able to figure out what each one represents.
+
+Line 1 then is _goggles = "G_Combat"; We need to change the data that is within the quote marks to match our selected goggles. Go back to where you exported the data from the arsenal and find the line that reads this addGoggles "G_Tactical_Clear"; This is the reference to the goggles we selected. Copy the text inside the quotes and paste it over the text in the loadout script. Line 1 of the loadout script should now read _goggles = "G_Tactical_Clear"; That is all there is to it.
+
+Line 2 brings in a new scripting "function". This tells the script to do something. In this case we use BIS_fnc_selectRandom. This makes the script randomly select a value from inside the square brackets in the code line. Inside the square brackets then you will see more quote marks or "strings". Each string contains data for an item, in this case the item is _helmet or our helmet choices. The square bracket "array" stores these as a sort of list that the function reads through to randomise the selection. If you go back to the exported data you will see that we selected a few different helmet types in the lines that read this addHeadgear "H_HelmetSpecB_snakeskin";. This will add a certain level of randomness to our equipment making things slightly more realistic since soldiers IRL rarely look uniformal in battle. Copy each unique helmet from the export data into the array in the loadout script. You should end up with:    
+_helmet = ["H_HelmetSpecB_paint2","H_HelmetSpecB_paint1","H_HelmetSpecB_snakeskin"] call BIS_fnc_selectRandom;  
+Note that we do not copy in the pilot helmets, these are done later.
+
+Line 3 is another random selection array. This time we are selecting _uniform or our uniform. Repeat the process above, this time looking for the line that reads this forceAddUniform "U_B_CombatUniform_mcam_worn"; in the export data. Remember we do not want the pilot gear at this stage so you should end up with:  
+_uniform = ["U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_tshirt","U_B_CombatUniform_mcam_vest","U_B_CombatUniform_mcam_worn"] call BIS_fnc_selectRandom;
+
+Line 4 is our _vest AKA our PLCE/webbing/chest rig or wahtever you call it. In this case however we only have 1 value. This will be our "basic" rifleman vest so select the vest from the line this addVest "V_PlateCarrier2_rgr"; in the rifleman/dragon/para-rescueman export data. It should end up as _vest = "V_PlateCarrier2_rgr";
+
+Line 5 is our _backpack and again should be our basic backpack from the rifleman data. I'll leave it to you to figure it out (don't worry the video shows it).
+
+The last section is a little strange and contains another new scripting function, the if statement. What we do here then is do something only IF the statement is true. Look at the code then:  
+_backpackRadio = _backpack;  
+if (GVARMAIN(mod_TFAR)) then {  
+	_backpackRadio = "tf_rt1523g_big_bwmod";  
+};  
+Here then we set the _backpackRadio to be our backpack. Then IF GVARMAIN(mod_TFAR) is true, we overwrite it. OK, what the hell does this mean? In simple terms, if we are using the TFAR mod, we replace the backpack radio with the value inside the statement. Change the string to suite the radio backpack from the commanders export data and you should get:  
+_backpackRadio = _backpack;  
+if (GVARMAIN(mod_TFAR)) then {  
+	_backpackRadio = "tf_rt1523g_big_rhs";  
+};  
+
+The finished product then should look like:  
+_goggles = "G_Tactical_Clear";  
+_helmet = ["H_HelmetSpecB_paint2","H_HelmetSpecB_paint1","H_HelmetSpecB_snakeskin"] call BIS_fnc_selectRandom;  
+_uniform = ["U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_tshirt","U_B_CombatUniform_mcam_vest","U_B_CombatUniform_mcam_worn"] call BIS_fnc_selectRandom;  
+_vest = "V_PlateCarrier2_rgr";  
+_backpack = "B_Kitbag_mcamo";  
+_backpackRadio = _backpack;  
+if (GVARMAIN(mod_TFAR)) then {  
+	_backpackRadio = "tf_rt1523g_big_rhs";  
+};
