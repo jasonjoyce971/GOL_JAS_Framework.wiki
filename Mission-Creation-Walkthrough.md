@@ -67,6 +67,8 @@ Since we will play as a western faction, we can delete the OPFOR and INDEP asset
 
 Companion Video:
 
+[Framework Wiki Part 2](https://youtu.be/zvGGkv57_2k)
+
 ### Faction Creation
 
 Rather than simply use a built in faction, we will go through the process of making a faction. This will help you in the future when you come to make more missions.
