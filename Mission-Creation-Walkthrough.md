@@ -31,7 +31,7 @@ The terrain is a major decision that can make or break your mission. There is no
 
 To that end then the terrain should be dictated by your mission concept. If you are building a mission that features mass armour formations, you need something open so the tanks can operate. If you're building a spec ops infiltration mission then you need cover and concealment so the team can infiltrate undetected. Think long and hard about your concept and choose a map and area that suite the concept as much as possible.
 
-For the purposes of our mission then we need an area that will allow the players to get eyes on enemy targets while staying hidden so they can fulfil the mission concept objective of targeting infrastructure either with designated artillery, designated airstrikes or the squads own weaponry. We also need a major objective for the friendly operation we are supporting. Stratis is a good choice for this. The valleys and forests give us ingress routes with concealment and we can use Mike 26, Camp Maxwell, Camp Rogain or the Airport as major objectives.
+For the purposes of our mission then we need an area that will allow the players to get eyes on enemy targets while staying hidden so they can fulfil the mission concept objective of targeting infrastructure either with designated artillery, designated airstrikes or the squads own weaponry. We also need a major objective for the friendly operation we are supporting in our story. Stratis is a good choice for this. The valleys and forests give us ingress routes with concealment and we can use Mike 26, Camp Maxwell, Camp Rogain or the Airport as major objectives.
 
 With that decision made then, we need to configure our mission file.
 
