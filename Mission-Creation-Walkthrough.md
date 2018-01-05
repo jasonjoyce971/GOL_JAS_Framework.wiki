@@ -243,30 +243,30 @@ if (GVARMAIN(mod_TFAR)) then {
 };
 
 On to block 2 then. The original is:  
-if (_role in ["fac","sl","ftl","g","jtac"]) then {
-    _vest = "V_PlateCarrierGL_mtp";
-};
-if (_role in ["ag","ammg"]) then {
-    _backpack = "B_Carryall_mcamo";
-};
-if (_role isEqualTo "crew") then {
-    _goggles = "G_Aviator";
-    _helmet = "H_PilotHelmetFighter_B";
-    _uniform = "U_B_PilotCoveralls";
-    _vest = "V_Rangemaster_belt";
-    _backpack = "B_Parachute";
-};
-if (_role isEqualTo "p") then {
-    _goggles = "G_Aviator";
-    _helmet = "H_PilotHelmetHeli_B";
-    _uniform = "U_B_HeliPilotCoveralls";
-    _vest = "V_PlateCarrier1_rgr";
-};
-if (_role isEqualTo "marksman") then {
-    _goggles = "G_Tactical_Clear";
-    _helmet = "H_Booniehat_mcamo";
-    _uniform = "U_B_CombatUniform_mcam_vest";
-    _vest = "V_PlateCarrier1_rgr";
+if (_role in ["fac","sl","ftl","g","jtac"]) then {  
+    _vest = "V_PlateCarrierGL_mtp";  
+};  
+if (_role in ["ag","ammg"]) then {  
+    _backpack = "B_Carryall_mcamo";  
+};  
+if (_role isEqualTo "crew") then {  
+    _goggles = "G_Aviator";  
+    _helmet = "H_PilotHelmetFighter_B";  
+    _uniform = "U_B_PilotCoveralls";  
+    _vest = "V_Rangemaster_belt";  
+    _backpack = "B_Parachute";  
+};  
+if (_role isEqualTo "p") then {  
+    _goggles = "G_Aviator";  
+    _helmet = "H_PilotHelmetHeli_B";  
+    _uniform = "U_B_HeliPilotCoveralls";  
+    _vest = "V_PlateCarrier1_rgr";  
+};  
+if (_role isEqualTo "marksman") then {  
+    _goggles = "G_Tactical_Clear";  
+    _helmet = "H_Booniehat_mcamo";  
+    _uniform = "U_B_CombatUniform_mcam_vest";  
+    _vest = "V_PlateCarrier1_rgr";  
 };  
 What we have here then is a collection of if statements. Just like the radio one, these will only do something if the statement is true. In these cases we go through roles and add equipment as needed. Lets look at the first one:  
 if (_role in ["fac","sl","ftl","g","jtac"]) then {
