@@ -128,6 +128,8 @@ That's all we need so hit export and paste the data into a notepad or whatever t
 
 Companion Video:
 
+[Framework Wiki Part 3](https://youtu.be/6sXTBGRZuHY)
+
 We need to repeat the process for the other roles. We won't go through it all again, simply make up the loadouts with the following items:
 
 AT Rifleman/Para-rescueman/Dragon Mortarman:
