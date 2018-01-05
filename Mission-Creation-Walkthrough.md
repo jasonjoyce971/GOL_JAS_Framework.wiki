@@ -216,7 +216,7 @@ Note that we do not copy in the pilot helmets, these are done later.
 Line 3 is another random selection array. This time we are selecting _uniform or our uniform. Repeat the process above, this time looking for the line that reads this forceAddUniform "U_B_CombatUniform_mcam_worn"; in the export data. Remember we do not want the pilot gear at this stage so you should end up with:  
 _uniform = ["U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_tshirt","U_B_CombatUniform_mcam_vest","U_B_CombatUniform_mcam_worn"] call BIS_fnc_selectRandom;
 
-Line 4 is our _vest AKA our PLCE/webbing/chest rig or wahtever you call it. In this case however we only have 1 value. This will be our "basic" rifleman vest so select the vest from the line this addVest "V_PlateCarrier2_rgr"; in the rifleman/dragon/para-rescueman export data. It should end up as _vest = "V_PlateCarrier2_rgr";
+Line 4 is our _vest AKA our PLCE/webbing/chest rig or whatever you call it. In this case however we only have 1 value. This will be our "basic" rifleman vest so select the vest from the line this addVest "V_PlateCarrier2_rgr"; in the rifleman/dragon/para-rescueman export data. It should end up as _vest = "V_PlateCarrier2_rgr";
 
 Line 5 is our _backpack and again should be our basic backpack from the rifleman data. I'll leave it to you to figure it out (don't worry the video shows it).
 
