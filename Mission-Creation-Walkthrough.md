@@ -293,6 +293,6 @@ The remaining blocks are the other weapons available to our roles. RifleC for ex
 
 Companion Video:
 
-
+[Framework Wiki Part 4](https://youtu.be/U_D_nL4W1ns)
 
 [Finished Product](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Examples/NATO-D.sqf) 
