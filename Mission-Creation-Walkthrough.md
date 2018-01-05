@@ -202,7 +202,7 @@ _vest = "V_PlateCarrierSpec_mtp";
 _backpack = "B_Kitbag_mcamo";  
 _backpackRadio = _backpack;  
 if (GVARMAIN(mod_TFAR)) then {  
-	_backpackRadio = "tf_rt1523g_big_bwmod";  
+    _backpackRadio = "tf_rt1523g_big_bwmod";  
 };  
 
 What we have here is a collection of variables. Think of variables as containers that hold information. _goggles is the container that holds our goggles for example. The variables are named in such a way that you should be able to figure out what each one represents.
@@ -223,12 +223,12 @@ Line 5 is our _backpack and again should be our basic backpack from the rifleman
 The last section is a little strange and contains another new scripting function, the if statement. What we do here then is do something only IF the statement is true. Look at the code then:  
 _backpackRadio = _backpack;  
 if (GVARMAIN(mod_TFAR)) then {  
-	_backpackRadio = "tf_rt1523g_big_bwmod";  
+    _backpackRadio = "tf_rt1523g_big_bwmod";  
 };  
 Here then we set the _backpackRadio to be our backpack. Then IF GVARMAIN(mod_TFAR) is true, we overwrite it. OK, what the hell does this mean? In simple terms, if we are using the TFAR mod, we replace the backpack radio with the value inside the statement. Change the string to suite the radio backpack from the commanders export data and you should get:  
 _backpackRadio = _backpack;  
 if (GVARMAIN(mod_TFAR)) then {  
-	_backpackRadio = "tf_rt1523g_big_rhs";  
+    _backpackRadio = "tf_rt1523g_big_rhs";  
 };  
 
 The finished product then should look like:  
@@ -239,5 +239,60 @@ _vest = "V_PlateCarrier2_rgr";
 _backpack = "B_Kitbag_mcamo";  
 _backpackRadio = _backpack;  
 if (GVARMAIN(mod_TFAR)) then {  
-	_backpackRadio = "tf_rt1523g_big_rhs";  
+    _backpackRadio = "tf_rt1523g_big_rhs";  
 };
+
+On to block 2 then. The original is:  
+if (_role in ["fac","sl","ftl","g","jtac"]) then {
+    _vest = "V_PlateCarrierGL_mtp";
+};
+if (_role in ["ag","ammg"]) then {
+    _backpack = "B_Carryall_mcamo";
+};
+if (_role isEqualTo "crew") then {
+    _goggles = "G_Aviator";
+    _helmet = "H_PilotHelmetFighter_B";
+    _uniform = "U_B_PilotCoveralls";
+    _vest = "V_Rangemaster_belt";
+    _backpack = "B_Parachute";
+};
+if (_role isEqualTo "p") then {
+    _goggles = "G_Aviator";
+    _helmet = "H_PilotHelmetHeli_B";
+    _uniform = "U_B_HeliPilotCoveralls";
+    _vest = "V_PlateCarrier1_rgr";
+};
+if (_role isEqualTo "marksman") then {
+    _goggles = "G_Tactical_Clear";
+    _helmet = "H_Booniehat_mcamo";
+    _uniform = "U_B_CombatUniform_mcam_vest";
+    _vest = "V_PlateCarrier1_rgr";
+};  
+What we have here then is a collection of if statements. Just like the radio one, these will only do something if the statement is true. In these cases we go through roles and add equipment as needed. Lets look at the first one:  
+if (_role in ["fac","sl","ftl","g","jtac"]) then {
+    _vest = "V_PlateCarrierGL_mtp";
+};  
+Here then we change the vest IF we are playing as the FAC, Squad Leader, Fire Team Leader, Grenadier or JTAC. Change the vest variable to suite the specialist vest we picked out for our commanders.
+
+As with all variables the rest should make sense now. The roles are pretty self explanatory with p meaning Rotary Pilot and Crew filling the role of Jet Pilot. See if you can figure it out for yourself. If you get stuck, follow the companion video for this section.
+
+Block 3 is smaller:  
+_silencer = "";
+_pointer = "CUP_acc_ANPEQ_15";
+_sight = "optic_ACO_grn";
+_bipod = "";  
+This block is used to create variables that we use later on in our weaponry. The variable names should make sense so copy in the data for our MX family suppressors and pointers. Leave bipod empty and make sight empty. Again if you get stuck, follow the video.
+
+Block 4 is the first of our weapons:  
+_rifle = ["arifle_MX_F", _silencer, _pointer, _sight, _bipod];
+_rifle_mag = "30Rnd_65x39_caseless_mag";
+_rifle_mag_tr = "30Rnd_65x39_caseless_mag_Tracer";  
+Here we define the rifle, rifle ball ammo magazine and rifle tracer magazine. The weapon itself uses the variables we defined in block 3. This way we do not need to copy the strings since the variables already contain the strings. Go ahead and fill it out.
+
+The remaining blocks are the other weapons available to our roles. RifleC for example is our carbine which is used by rotary pilots. If a piece of equipment needs something that isn't defined in block 3, simply add the data as a string. See if you can figure it out for yourself. As before, if you need help, follow the companion video.
+
+Companion Video:
+
+
+
+Finished Product:  
