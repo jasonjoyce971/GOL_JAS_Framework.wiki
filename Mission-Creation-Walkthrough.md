@@ -47,6 +47,8 @@ This prepares the folder for use in the editor.
 
 Companion Video:
 
+[Framework Wiki Part 1](https://youtu.be/-zomKKJBcMs)
+
 ### Welcome to the Editor
 
 The editor interface is pretty straight forward and has 4 main features:
