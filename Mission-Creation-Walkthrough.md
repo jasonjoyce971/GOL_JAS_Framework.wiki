@@ -277,9 +277,9 @@ Here then we change the vest IF we are playing as the FAC, Squad Leader, Fire Te
 As with all variables the rest should make sense now. The roles are pretty self explanatory with p meaning Rotary Pilot and Crew filling the role of Jet Pilot. See if you can figure it out for yourself. If you get stuck, follow the companion video for this section.
 
 Block 3 is smaller:  
-_silencer = "";
-_pointer = "CUP_acc_ANPEQ_15";
-_sight = "optic_ACO_grn";
+_silencer = "";  
+_pointer = "CUP_acc_ANPEQ_15";  
+_sight = "optic_ACO_grn";  
 _bipod = "";  
 This block is used to create variables that we use later on in our weaponry. The variable names should make sense so copy in the data for our MX family suppressors and pointers. Leave bipod empty and make sight empty. Again if you get stuck, follow the video.
 
