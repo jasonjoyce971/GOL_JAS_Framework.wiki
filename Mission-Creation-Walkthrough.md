@@ -337,3 +337,11 @@ To recap then we will use:
 * Condor - V-44 Blackfish operating from the USS Wasp
 
 We know what we need, now we need to setup our "HQ".
+
+### HQ Setup
+
+The details on setting up the HQ are listed in their own page [here](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/HQ-Setup)  
+
+While that gives us the basics we will go through it for the purposes of this tutorial. First up then we must delete the stuff we will not use. This includes the OPFOR player slots and crates, the INDEP player slots and crates and the SWAT ammo box. We also delete the entire AAC spawner for this operation. The reason we do this is because the AAC spawner will give us basic NATO aircraft but we want something different.
+
+With that done, drag the BLUFOR items to the south west coast of the airfield. This is where we will place our ships.
