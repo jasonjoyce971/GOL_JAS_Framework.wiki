@@ -313,7 +313,7 @@ The AAC air callsigns are as follows:
 * Condor - Fixed Wing or VTOL Transport Plane providing heavy logistic support
 * Spooky - Fixed Wing or VTOL Gunship providing recon and heavy bombardment Close Air Support
 
-The AAC also operate a selection of ground callsigns. These are designed to replace aircraft if your mission requires it. If, for example, you want to make a mission where we play as a guerrilla force, they would not normally be expected to have air support. They could however have other support assets and using the redundant pilots makes the most sense. The ground effect callsigns are as follows:
+The AAC also operate a selection of ground callsigns. These are designed to replace aircraft if your mission requires it. If, for example, you want to make a mission where we play as a guerrilla force, they would not normally be expected to have air support. They could however have other support assets and using the redundant pilots in these roles makes the most sense. The ground effect callsigns are as follows:
 * Anvil - Infantry Fighting Vehicle or Main Battle Tank providing transport and Anti-Tank fire support replacing Raven, Giant, Zeus and Phantom
 * Dragon - Mortar Team providing heavy bombardment fire support replacing Angel, Zeus, Phantom and Spooky
 * Hunter - Sniper/Scout team providing close target recce replacing Angel, Zeus, Phantom, Banshee and Spooky
