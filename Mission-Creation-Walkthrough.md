@@ -9,7 +9,7 @@ The easiest way to go about creating a mission is to work through the process in
 * [Initial File Setup](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#initial-file-setup)
 * [Choose/Create Faction to suite mission concept and terrain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#faction-creation)
 * [Select AAC Assets to suite mission concept and terrain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#select-aac-assets-to-suite-mission-concept-and-terrain)
-* Layout initial "HQ" starting/respawn area
+* [Layout initial "HQ" starting/respawn area](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#hq-setup)
 * Test loadout, AAC Assets and respawn system
 * Construct and test objectives sequentially working through mission timeline
 * Full play test
@@ -338,7 +338,7 @@ To recap then we will use:
 
 We know what we need, now we need to setup our "HQ".
 
-### HQ Setup
+### Layout initial "HQ" starting/respawn area
 
 The details on setting up the HQ are listed in their own page [here](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/HQ-Setup)  
 
