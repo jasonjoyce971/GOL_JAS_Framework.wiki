@@ -8,7 +8,7 @@ The easiest way to go about creating a mission is to work through the process in
 * [Choose terrain to suite mission concept](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#terrain)
 * [Initial File Setup](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#initial-file-setup)
 * [Choose/Create Faction to suite mission concept and terrain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#faction-creation)
-* Select AAC Assets to suite mission concept and terrain
+* [Select AAC Assets to suite mission concept and terrain](https://github.com/jasonjoyce971/GOL_JAS_Framework/wiki/Mission-Creation-Walkthrough#select-aac-assets-to-suite-mission-concept-and-terrain)
 * Layout initial "HQ" starting/respawn area
 * Test loadout, AAC Assets and respawn system
 * Construct and test objectives sequentially working through mission timeline
@@ -298,3 +298,33 @@ Companion Video:
 [Finished Product](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Examples/NATO-D.sqf) 
 
 ### Select AAC Assets to suite mission concept and terrain  
+
+While our clan operates primarily as an infantry force, the AAC is a vital part of the mission plan providing logistic, medical and fire support to the infantry effort. Just as the infantry require the right tools for the job, so do the AAC. The AAC tools are obviously their aircraft and selecting the right aircraft for the job is critical to the success of the air effort.
+
+The AAC operate a set of specific SOPs, each referring to an aircraft type and role. These "callsigns" are the building blocks of the air effort and should be dictated by the mission in the same way that the infantry weapons and terrain are. Each callsign then needs the tools to perform their individual role but you need not use all callsigns. You need to select those callsigns that will be able to be manned AND suite the mission.
+
+The AAC air callsigns are as follows:
+* Raven - Small to Medium sized Transport Helicopter providing medical and logistic support
+* Giant - Medium to Large sized Transport Helicopter providing heavy logistic support
+* Angel - Light Attack Helicopter providing recon and light Close Air Support
+* Zeus - Helicopter Gunship providing recon and heavy Close Air Support
+* Phantom - Ground Attack Fighter providing recon and heavy Close Air Support
+* Banshee - Air Superiority Fighter providing recon, Suppression of Enemy Air Defence, Combat Air Patrol and Escort
+* Condor - Fixed Wing or VTOL Transport Plane providing heavy logistic support
+* Spooky - Fixed Wing or VTOL Gunship providing recon and heavy bombardment Close Air Support
+
+The AAC also operate a selection of ground callsigns. These are designed to replace aircraft if your mission requires it. If, for example, you want to make a mission where we play as a guerrilla force, they would not normally be expected to have air support. They could however have other support assets and using the redundant pilots makes the most sense. The ground effect callsigns are as follows:
+* Anvil - Infantry Fighting Vehicle or Main Battle Tank providing transport and Anti-Tank fire support replacing Raven, Giant, Zeus and Phantom
+* Dragon - Mortar Team providing heavy bombardment fire support replacing Angel, Zeus, Phantom and Spooky
+* Hunter - Sniper/Scout team providing close target recce replacing Angel, Zeus, Phantom, Banshee and Spooky
+
+The final AAC callsign is Hammer. Hammer is the Forward Air Controller and acts as the link between the infantry and the AAC. This callsign can be filled by a dedicated AAC FAC or by a qualified infantry JTAC. This callsign is an infantry role and does not require a vehicle.
+
+We need to select callsigns and aircraft that suite our mission concept. The concept remember is Special Forces targeting OPFOR infrastructure ahead of a friendly advance. Stratis as a terrain only has 1 airfield and to be honest it makes very little sense for us to be advancing from there. Instead it makes more sense for our advance to come in the form of a maritime attack. To that end we need a way to build an airfield on water. Luckily this is what Aircraft Carriers are for. We will use a combination of the USS Freedom and USS Wasp to give us landing space for our aircraft.
+
+This narrows down our selection of aircraft somewhat since we now know that we need carrier capable aircraft. While this doesn't really matter for helicopters, it does affect planes which must be able to land either vertically or using the arrestor wire system. We also need to bear in mind AAC manning levels and the mission concept. SF would normally be able to call on very heavy support as part of their role and the AAC can usually count 2 pilots. Our aircraft needs then are narrowed down to:
+* Transport/Medical support
+* Heavy CAS
+* Air Superiority
+
+Ok, firstly we need to get rid of one of those assets since we wont have the pilots to man all the aircraft.
