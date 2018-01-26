@@ -359,6 +359,7 @@ Before we can use the ships then, we need to layout the deck spaces. The USS Fre
 The USS Freedom is the easier of the two platforms to configure so we will start with her. To make her operational then we need:
 * At least 2 F/A-181s (one to fly and a spare)
 * Firewills rearm object to allow the pilots to rearm/refuel/repair as needed  
+
 To keep the aircraft away from the working parts of the deck, we will use the lifts. They serve no purpose on this ship so make perfect parking spots. We will also place rearm objects close to each lift to allow the pilots to select their payload prior to take off. Finally we will add another rearm object between the front 2 catapults to make rolling resupply faster:
 
 ![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/FreedomAssets.jpg)
