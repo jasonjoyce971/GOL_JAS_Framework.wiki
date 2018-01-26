@@ -17,7 +17,7 @@ The easiest way to go about creating a mission is to work through the process in
 
 ### Base Mission Concept
 
-This is where the whole process starts. Any fool can throw a selection of enemy into a town and call it a mission but this would be a very poor game. The best missions have an overarching story behind them that drives the mission and makes the player feel like their actions and performance has some sort of impact. The term "immersion" is thrown around by a lot of players and this first stage is critical to building the immersion that will make players want to replay your mission over and over.
+This is where the whole process starts. Any fool can throw a selection of enemy into a town and call it a mission but this would be a very poor game. The best missions have an overarching story behind them that drives the mission and makes the player feel like their actions and performance have some sort of impact. The term "immersion" is thrown around by a lot of players and this first stage is critical to building the immersion that will make players want to replay your mission over and over.
 
 The problem here is that no-one can tell you what makes a good mission concept. This is something only you can decide upon based on your own experiences in game. When you're playing if you see a particularly nasty hill or a claustrophobic town filled with alleys and find yourself thinking "I'd hate to be attacking that", you've got the basis of a mission. If you're watching a movie and see a special forces air mobile strike on a building and think "that would be cool as fuck", you've got the basis of a mission.
 
