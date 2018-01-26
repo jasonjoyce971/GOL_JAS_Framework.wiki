@@ -348,7 +348,9 @@ With that done, drag the BLUFOR items to the south west coast of the airfield. T
 
 We need to arrange our ships so that we can deploy from them safely and in a way that limits the time taken to get to the fighting. Placing them side by side is the easiest way of achieving this but which direction should we use? We need to consider the flight paths of the AAC to determine this. If this was a static airbase there wouldn't be any options but you cannot simply throw a plane at a ship in any direction. The pilot must make an approach meaning he needs a clear run at the flight deck. The flight path then becomes a sort of oval. You have an outbound route and an inbound route that form to long oval sides with the AO and the airbase forming the short sides. To make things run more smoothly and thus speed up turnaround times in mission, we should align the ships with the oval. The AO is roughly to the East of the ships so we know that our "long edges" will roughly run East-West. That makes our "short edges" North-South. If the pilot was landing toward the South he would be exposed to the enemy at the airbase while he makes his approach so we want him to land travelling North to minimise the danger. This means that we should make the USS Freedom face North. We then place the USS Wasp to the West of the Freedom. We do this since the Wasp is where our medical facility will be and we don't want to risk it to enemy fire.
 
-// INSERT SHIP POSITION IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/shipposition.jpg)
+
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/shippositionmap.jpg)
 
 Note that to make the USS Freedom face North you must set its Z Rotation to 180. Also note that we use the empty version of the USS Wasp so we do not have to worry about automatically spawned vehicles ruining our HQ Area.
 
@@ -359,9 +361,9 @@ The USS Freedom is the easier of the two platforms to configure so we will start
 * Firewills rearm object to allow the pilots to rearm/refuel/repair as needed  
 To keep the aircraft away from the working parts of the deck, we will use the lifts. They serve no purpose on this ship so make perfect parking spots. We will also place rearm objects close to each lift to allow the pilots to select their payload prior to take off. Finally we will add another rearm object between the front 2 catapults to make rolling resupply faster:
 
-// INSERT USS FREEDOM ASSETS IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/FreedomAssets.jpg)
 
-// INSERT USS FREEDOM LAYOUT IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/FreedomLayout.jpg)
 
 The USS Wasp takes a bit more effort. As with the Freedom, there is a list of operational requirements:
 * At least 2 MH-8s (one to fly and a spare)
@@ -372,18 +374,18 @@ The USS Wasp takes a bit more effort. As with the Freedom, there is a list of op
 * Initial Player spawn points  
 To begin with then we need to allocate deck space to the aircraft. They need to be able to lift and land safely so each chopper can use specific parking spots as laid out in the [AAC LHD SOP](http://www.gol-clan.co.uk/forum/topic/2826-landing-helicopter-dock-operations/). By carefully positioning the aircraft then, we populate the flight deck:
 
-// INSERT USS WASP ASSET IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/WaspAssets.jpg)
 
-// INSERT USS WASP FLIGHT DECK LAYOUT IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/WaspLayout.jpg)
 
 Note that these aircraft do not need the rearm object since they are not armed. They do however, need a way to re-fuel and repair. We can achieve this by using the service station object. We need deck space for this that is big enough to hold both our Condors and our Ravens. Delete the rear most V-44 and position the service station object on the crows foot remembering to raise it to deck height!
 
-// INSERT SERVICE STATION IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/ServiceStation.jpg)
 
 We now have a clear space where the choppers can land to be serviced. We can also use this area for our supply crates and medical area giving us a "chopper admin area" at the rear of the LHD:
 
-// INSERT SUPPLY CRATE POSITION IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/SupplyCrates.jpg)
 
 The last thing to position then is the role selection box and the player initial spawn points. We could put these on the hangar deck, on the well deck or even inside the superstructure but for the purposes of this tutorial we will just put them on the flight deck. Drag them over and position them in the chopper admin area, remembering to raise them to deck height. Note we position the role selection box off to the side of the deck so that when we move away from base, the deck is clear:
 
-// INSERT PLAYER POSITION IMAGE
+![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/PlayerPositions.jpg)
