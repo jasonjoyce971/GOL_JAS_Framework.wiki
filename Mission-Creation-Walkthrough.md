@@ -372,6 +372,7 @@ The USS Wasp takes a bit more effort. As with the Freedom, there is a list of op
 * Medical facilities (a clear area with medical supplies where the AAC can treat T-2s)
 * Role selection box
 * Initial Player spawn points  
+
 To begin with then we need to allocate deck space to the aircraft. They need to be able to lift and land safely so each chopper can use specific parking spots as laid out in the [AAC LHD SOP](http://www.gol-clan.co.uk/forum/topic/2826-landing-helicopter-dock-operations/). By carefully positioning the aircraft then, we populate the flight deck:
 
 ![](https://github.com/jasonjoyce971/GOL_JAS_Framework/blob/master/Images/WaspAssets.jpg)
